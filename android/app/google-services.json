@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "572909898155",
+    "project_id": "edu-shelv",
+    "storage_bucket": "edu-shelv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:572909898155:android:5cf8860f2bec1b4d9aaaee",
+        "android_client_info": {
+          "package_name": "me.ritom.edu_shelv"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "572909898155-dei2f6je559c0esbke3su154pf2gjdpa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "me.ritom.edu_shelv",
+            "certificate_hash": "9c59dd296a52a40c09300df3a11549dc3e89159b"
+          }
+        },
+        {
+          "client_id": "572909898155-7i6h767q6emumfnrhakdp23uu986707f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXG1T85PNdPGid5faReRhHvCn-H6KrJ3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "572909898155-7i6h767q6emumfnrhakdp23uu986707f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "572909898155-7ou8j486e0tlpdr50gti1eu5j0miitq6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "me.ritom.eduShelv"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,57 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "edu-shelv",
+          "appId": "1:572909898155:android:5cf8860f2bec1b4d9aaaee",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "edu-shelv",
+          "appId": "1:572909898155:ios:12b36b7bffb33cc79aaaee",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "edu-shelv",
+          "appId": "1:572909898155:ios:12b36b7bffb33cc79aaaee",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "edu-shelv",
+          "configurations": {
+            "android": "1:572909898155:android:5cf8860f2bec1b4d9aaaee",
+            "ios": "1:572909898155:ios:12b36b7bffb33cc79aaaee",
+            "macos": "1:572909898155:ios:12b36b7bffb33cc79aaaee",
+            "web": "1:572909898155:web:fe878c876cbab7b19aaaee",
+            "windows": "1:572909898155:web:1f3916bba8d6f8939aaaee"
+          }
+        }
+      }
+    }
+  },
+  "emulators": {
+    "auth": {
+      "port": 9099
+    },
+    "firestore": {
+      "port": 8080
+    },
+    "database": {
+      "port": 9000
+    },
+    "ui": {
+      "enabled": true,
+      "port": 4000
+    },
+    "singleProjectMode": true
+  }
+}
