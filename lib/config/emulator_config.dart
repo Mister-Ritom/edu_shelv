@@ -1,5 +1,3 @@
-import 'dart:io' show Platform;
-
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_database/firebase_database.dart';
@@ -10,7 +8,9 @@ import 'package:flutter/foundation.dart';
 /// Called automatically in debug & profile modes (i.e. everything except
 /// release). Uses `10.0.2.2` on Android emulators and `localhost` elsewhere.
 Future<void> connectToEmulators() async {
-  final host = (!kIsWeb && Platform.isAndroid) ? '10.0.2.2' : 'localhost';
+  final host = (!kIsWeb && defaultTargetPlatform == TargetPlatform.android)
+      ? '10.0.2.2'
+      : 'localhost';
 
   // Auth emulator
   await FirebaseAuth.instance.useAuthEmulator(host, 9099);
